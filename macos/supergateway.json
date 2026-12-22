@@ -1,0 +1,22 @@
+{
+  "host": "127.0.0.1",
+  "port": 8010,
+  "logLevel": "none",
+  "healthEndpoint": ["/healthz"],
+  "mcpServers": {
+    "files": {
+      "path": "/",
+      "command": "node",
+      "args": [
+        "node_modules/@modelcontextprotocol/server-filesystem/dist/index.js",
+        "--confine-roots",
+        "--read-only",
+        "${HOME}/Gemini-Share"
+      ],
+      "outputTransport": "streamableHttp",
+      "streamableHttpPath": "/mcp",
+      "stateful": true,
+      "sessionTimeout": 1800000
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "gemini-pc-mcp-kit",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server-filesystem": "2.5.0",
+    "supergateway": "4.5.0"
+  }
+}
